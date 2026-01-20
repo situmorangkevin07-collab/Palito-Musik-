@@ -1,0 +1,222 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PALITO MUSIK | Musik Adat Batak & Event</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+    body {
+      background: #0f0f0f;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+    section {
+      min-height: 100vh;
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }/* HERO */
+.hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+    repeating-linear-gradient(45deg, #7b0000, #7b0000 10px, #1a0000 10px, #1a0000 20px);
+}
+.logo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, #fff 18%, #caa000 19%, #7b0000 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 40px rgba(0,0,0,0.8);
+  margin-bottom: 25px;
+}
+.logo svg {
+  width: 90px;
+  height: 90px;
+}
+.hero h1 {
+  font-size: 44px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+.hero p {
+  opacity: 0.85;
+  font-size: 18px;
+}
+
+/* ABOUT */
+.about {
+  background:
+    linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.95)),
+    repeating-linear-gradient(90deg, rgba(255,215,0,0.18), rgba(255,215,0,0.18) 8px, rgba(0,0,0,0.2) 8px, rgba(0,0,0,0.2) 16px);
+}
+.about h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+.about p {
+  max-width: 700px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+.services {
+  list-style: none;
+  margin-bottom: 35px;
+}
+.services li {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+/* CTA */
+.cta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.btn {
+  padding: 14px 26px;
+  border-radius: 40px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;
+  background: #25d366;
+  box-shadow: 0 0 20px rgba(37,211,102,0.5);
+}
+.btn.secondary {
+  background: #7b0000;
+  box-shadow: 0 0 20px rgba(123,0,0,0.6);
+}
+.footer {
+  font-size: 14px;
+  opacity: 0.6;
+  margin-top: 40px;
+}
+
+  </style>
+</head>
+<body>  <!-- HALAMAN 1 -->  <section class="hero" id="home">
+    <div class="logo">
+      <!-- LOGO PALITO MUSIK – TIMELESS BATak INSTRUMENT ANIMATED SVG -->
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <style>
+          .pulse { animation: pulse 3s infinite; transform-origin: center; }
+          .swing { animation: swing 4s infinite ease-in-out; transform-origin: top center; }
+          .beat { animation: beat 1.5s infinite; transform-origin: center; }
+          @keyframes pulse { 0%,100%{opacity:0.7;} 50%{opacity:1;} }
+          @keyframes swing { 0%{transform:rotate(-3deg);} 50%{transform:rotate(3deg);} 100%{transform:rotate(-3deg);} }
+          @keyframes beat { 0%{transform:scale(1);} 50%{transform:scale(1.05);} 100%{transform:scale(1);} }
+        </style><!-- Outer sacred circle -->
+    <circle cx="150" cy="150" r="135" fill="#7b0000" stroke="#d4af37" stroke-width="8" class="pulse" />
+
+    <!-- Ulos pattern -->
+    <g stroke="#d4af37" stroke-width="5" opacity="0.9">
+      <line x1="60" y1="90" x2="240" y2="90" />
+      <line x1="60" y1="120" x2="240" y2="120" />
+      <line x1="60" y1="180" x2="240" y2="180" />
+      <line x1="60" y1="210" x2="240" y2="210" />
+    </g>
+
+    <!-- Gondang (drum Batak) -->
+    <g class="beat">
+      <ellipse cx="150" cy="155" rx="55" ry="25" fill="#3b1a00" />
+      <ellipse cx="150" cy="145" rx="55" ry="25" fill="#6b2e00" />
+    </g>
+
+    <!-- Sarune (wind instrument) -->
+    <g class="swing" transform="translate(140 60)">
+      <rect x="0" y="0" width="20" height="90" rx="6" fill="#d4af37" />
+      <polygon points="-10,0 30,0 10,-20" fill="#d4af37" />
+    </g>
+          <!-- Sound Wave Animation -->
+    <g transform="translate(75 235)">
+      <rect x="0" y="0" width="10" height="30" fill="#d4af37">
+        <animate attributeName="height" values="10;30;15;35;10" dur="1.2s" repeatCount="indefinite" />
+        <animate attributeName="y" values="20;0;15;0;20" dur="1.2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="20" y="0" width="10" height="30" fill="#d4af37">
+        <animate attributeName="height" values="15;35;20;40;15" dur="1s" repeatCount="indefinite" />
+        <animate attributeName="y" values="15;0;10;0;15" dur="1s" repeatCount="indefinite" />
+      </rect>
+      <rect x="40" y="0" width="10" height="30" fill="#d4af37">
+        <animate attributeName="height" values="20;45;25;50;20" dur="0.9s" repeatCount="indefinite" />
+        <animate attributeName="y" values="10;0;5;0;10" dur="0.9s" repeatCount="indefinite" />
+      </rect>
+      <rect x="60" y="0" width="10" height="30" fill="#d4af37">
+        <animate attributeName="height" values="15;35;20;40;15" dur="1s" repeatCount="indefinite" />
+        <animate attributeName="y" values="15;0;10;0;15" dur="1s" repeatCount="indefinite" />
+      </rect>
+      <rect x="80" y="0" width="10" height="30" fill="#d4af37">
+        <animate attributeName="height" values="10;30;15;35;10" dur="1.2s" repeatCount="indefinite" />
+        <animate attributeName="y" values="20;0;15;0;20" dur="1.2s" repeatCount="indefinite" />
+      </rect>
+    </g>
+  </svg>
+</div>
+<h1>PALITO MUSIK</h1>
+<p>Spesialis Musik Adat Batak & Event Pesta</p>
+
+  </section>  <!-- HALAMAN 2 -->  <section class="about" id="about">
+    <h2>Menyediakan Alat Musik Pesta</h2>
+    <p>
+      PALITO MUSIK melayani kebutuhan musik adat Batak dan hiburan untuk acara sakral maupun pesta umum.
+      Kami fokus pada kualitas suara, ketepatan adat, dan profesionalisme di setiap acara.
+    </p>
+    <ul class="services">
+      <li>• Pernikahan Adat Batak</li>
+      <li>• Saur Matua</li>
+      <li>• Event Besar</li>
+      <li>• Event Kecil</li>
+    </ul>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/6282167811753" target="_blank">WhatsApp 1</a>
+      <a class="btn secondary" href="https://wa.me/6282277826460" target="_blank">WhatsApp 2</a>
+    </div>
+    <div class="footer">© PALITO MUSIK – Musik Batak yang Berkelas</div>
+  </section>  <!-- CUSTOMER RATING SECTION -->  <section class="rating-section">
+    <h2>Penilaian Pelanggan</h2>
+    <p>Nilai layanan PALITO MUSIK</p><div class="stars" id="stars">
+  <span data-value="1">★</span>
+  <span data-value="2">★</span>
+  <span data-value="3">★</span>
+  <span data-value="4">★</span>
+  <span data-value="5">★</span>
+</div>
+
+<p id="rating-result">Belum ada penilaian</p>
+
+  </section>  <script>
+    const stars = document.querySelectorAll('.stars span');
+    const result = document.getElementById('rating-result');
+    let savedRating = localStorage.getItem('palitoRating');
+
+    if (savedRating) {
+      result.textContent = `Rating Anda: ${savedRating} / 5`;
+      stars.forEach(star => {
+        if (star.dataset.value <= savedRating) {
+          star.classList.add('active');
+        }
+      });
+    }
+
+    stars.forEach(star => {
+      star.addEventListener('click', () => {
+        const value = star.dataset.value;
+        localStorage.setItem('palitoRating', value);
+        result.textContent = `Rating Anda: ${value} / 5`;
+        stars.forEach(s => s.classList.remove('active'));
+        stars.forEach(s => {
+          if (s.dataset.value <= value) s.classList.add('active');
+        });
+      });
+    });
+  </script></body>
+</html>
